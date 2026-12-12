@@ -1,0 +1,504 @@
+[
+  {
+    "id": 1,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genres": [
+      "Romance",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.7,
+    "year": 1813,
+    "synopsis": "Elizabeth Bennet navigates the social expectations of early nineteenth-century England while forming her opinions of the wealthy Mr. Darcy. The novel is a witty study of class, family pressure, and first impressions.",
+    "cover": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+    "file": "pride-and-prejudice.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1342"
+  },
+  {
+    "id": 2,
+    "title": "Frankenstein; Or, The Modern Prometheus",
+    "author": "Mary Shelley",
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1818,
+    "synopsis": "A young scientist creates a living being from assembled parts and then recoils from his creation. The story explores ambition, responsibility, and the consequences of playing creator.",
+    "cover": "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+    "file": "frankenstein.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/84"
+  },
+  {
+    "id": 3,
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "genres": [
+      "Horror",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.6,
+    "year": 1897,
+    "synopsis": "Told through diaries, letters, and newspaper clippings, the story follows a group of characters who confront an ancient nobleman arriving in England. Their investigation pits modern reason against old superstition.",
+    "cover": "https://www.gutenberg.org/cache/epub/345/pg345.cover.medium.jpg",
+    "file": "dracula.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/345"
+  },
+  {
+    "id": 4,
+    "title": "Moby-Dick; or, The Whale",
+    "author": "Herman Melville",
+    "genres": [
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.2,
+    "year": 1851,
+    "synopsis": "A wandering sailor joins the crew of a whaling ship commanded by the intense Captain Ahab. The voyage becomes a meditation on obsession, nature, and the limits of human control.",
+    "cover": "https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg",
+    "file": "moby-dick.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/2701"
+  },
+  {
+    "id": 5,
+    "title": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "genres": [
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1884,
+    "synopsis": "A boy escapes his troubled home and travels down the Mississippi River with a runaway enslaved man. Their journey exposes the contradictions and cruelties of the society around them.",
+    "cover": "https://www.gutenberg.org/cache/epub/76/pg76.cover.medium.jpg",
+    "file": "the-adventures-of-huckleberry-finn.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/76"
+  },
+  {
+    "id": 6,
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1876,
+    "synopsis": "A mischievous boy growing up along the Mississippi River turns everyday life into a series of pranks and escapades. His adventures blend humor with moments of real danger and moral discovery.",
+    "cover": "https://www.gutenberg.org/cache/epub/74/pg74.cover.medium.jpg",
+    "file": "the-adventures-of-tom-sawyer.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/74"
+  },
+  {
+    "id": 7,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.6,
+    "year": 1847,
+    "synopsis": "An orphaned girl endures hardship and neglect before becoming a governess at a mysterious country estate. Her strong sense of self is tested by love, secrecy, and the constraints of her time.",
+    "cover": "https://www.gutenberg.org/cache/epub/1260/pg1260.cover.medium.jpg",
+    "file": "jane-eyre.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1260"
+  },
+  {
+    "id": 8,
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.1,
+    "year": 1847,
+    "synopsis": "The intense relationship between Catherine Earnshaw and Heathcliff shapes two generations on the Yorkshire moors. Their passion and resentment leave lasting marks on everyone around them.",
+    "cover": "https://www.gutenberg.org/cache/epub/768/pg768.cover.medium.jpg",
+    "file": "wuthering-heights.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/768"
+  },
+  {
+    "id": 9,
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1865,
+    "synopsis": "A curious girl follows a white rabbit down a hole and enters a nonsensical world full of strange creatures and riddles. The story blends playful logic with sharp satire and vivid imagination.",
+    "cover": "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+    "file": "alices-adventures-in-wonderland.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/11"
+  },
+  {
+    "id": 10,
+    "title": "Through the Looking-Glass",
+    "author": "Lewis Carroll",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.2,
+    "year": 1871,
+    "synopsis": "Alice climbs through a mirror into a reversed world where she becomes a piece in a giant chess game. The sequel offers more wordplay, poetry, and absurd encounters.",
+    "cover": "https://www.gutenberg.org/cache/epub/12/pg12.cover.medium.jpg",
+    "file": "through-the-looking-glass.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/12"
+  },
+  {
+    "id": 11,
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1890,
+    "synopsis": "A handsome young man wishes that his portrait would age instead of him, and the wish comes true. The novel examines vanity, temptation, and the hidden cost of a careless life.",
+    "cover": "https://www.gutenberg.org/cache/epub/174/pg174.cover.medium.jpg",
+    "file": "the-picture-of-dorian-gray.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/174"
+  },
+  {
+    "id": 12,
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.2,
+    "year": 1895,
+    "synopsis": "An inventor builds a machine that carries him far into the future. What he finds there challenges his assumptions about progress and the fate of civilization.",
+    "cover": "https://www.gutenberg.org/cache/epub/35/pg35.cover.medium.jpg",
+    "file": "the-time-machine.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/35"
+  },
+  {
+    "id": 13,
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1898,
+    "synopsis": "Martian machines land in England and begin a devastating campaign against humanity. The story follows one man's struggle to survive as familiar society collapses around him.",
+    "cover": "https://www.gutenberg.org/cache/epub/36/pg36.cover.medium.jpg",
+    "file": "the-war-of-the-worlds.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/36"
+  },
+  {
+    "id": 14,
+    "title": "The Invisible Man",
+    "author": "H. G. Wells",
+    "genres": [
+      "Sci-Fi",
+      "Thriller",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4,
+    "year": 1897,
+    "synopsis": "A scientist discovers how to make himself invisible but cannot reverse the process. His isolation and growing desperation turn him against the community around him.",
+    "cover": "https://www.gutenberg.org/cache/epub/5230/pg5230.cover.medium.jpg",
+    "file": "the-invisible-man.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/5230"
+  },
+  {
+    "id": 15,
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1900,
+    "synopsis": "A young girl is carried by a cyclone into a magical land and sets out to find a way home. Along the road she meets companions who are each searching for something they believe they lack.",
+    "cover": "https://www.gutenberg.org/cache/epub/55/pg55.cover.medium.jpg",
+    "file": "the-wonderful-wizard-of-oz.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/55"
+  },
+  {
+    "id": 16,
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "genres": [
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1883,
+    "synopsis": "A young innkeeper's son discovers a map leading to buried pirate treasure. His voyage becomes a dangerous test of courage and judgment among a crew with divided loyalties.",
+    "cover": "https://www.gutenberg.org/cache/epub/120/pg120.cover.medium.jpg",
+    "file": "treasure-island.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/120"
+  },
+  {
+    "id": 17,
+    "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+    "author": "Robert Louis Stevenson",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1886,
+    "synopsis": "A respectable London doctor experiments with a potion that separates his good and evil sides. The results reveal how fragile self-control can be.",
+    "cover": "https://www.gutenberg.org/cache/epub/43/pg43.cover.medium.jpg",
+    "file": "the-strange-case-of-dr-jekyll-and-mr-hyde.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/43"
+  },
+  {
+    "id": 18,
+    "title": "The Call of the Wild",
+    "author": "Jack London",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1903,
+    "synopsis": "A domesticated dog is stolen and sold into service during the Klondike Gold Rush. He must adapt to harsh conditions and the pull of his wild ancestry.",
+    "cover": "https://www.gutenberg.org/cache/epub/215/pg215.cover.medium.jpg",
+    "file": "the-call-of-the-wild.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/215"
+  },
+  {
+    "id": 19,
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "genres": [
+      "Historical",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1859,
+    "synopsis": "Set in London and Paris before and during the French Revolution, the novel follows characters caught between personal loyalties and political upheaval. Sacrifice and resurrection are central themes.",
+    "cover": "https://www.gutenberg.org/cache/epub/98/pg98.cover.medium.jpg",
+    "file": "a-tale-of-two-cities.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/98"
+  },
+  {
+    "id": 20,
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1861,
+    "synopsis": "An orphaned boy receives an unexpected fortune from an unknown benefactor and enters a world of gentility. His changing fortunes force him to reconsider what truly makes a person worthy.",
+    "cover": "https://www.gutenberg.org/cache/epub/1400/pg1400.cover.medium.jpg",
+    "file": "great-expectations.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1400"
+  },
+  {
+    "id": 21,
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1838,
+    "synopsis": "An orphan escapes a workhouse and falls in with a group of young pickpockets in London. The novel exposes the cruelty of poverty and the institutions meant to address it.",
+    "cover": "https://www.gutenberg.org/cache/epub/730/pg730.cover.medium.jpg",
+    "file": "oliver-twist.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/730"
+  },
+  {
+    "id": 22,
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.8,
+    "year": 1844,
+    "synopsis": "A wrongly imprisoned sailor escapes and discovers a vast hidden fortune. He uses his new wealth and knowledge to reshape the lives of those who betrayed him.",
+    "cover": "https://www.gutenberg.org/cache/epub/1184/pg1184.cover.medium.jpg",
+    "file": "the-count-of-monte-cristo.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1184"
+  },
+  {
+    "id": 23,
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "genres": [
+      "Adventure",
+      "Historical",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1844,
+    "synopsis": "A young Gascon arrives in Paris hoping to join the king's musketeers. He quickly becomes entangled in intrigue involving powerful figures and dangerous rivals.",
+    "cover": "https://www.gutenberg.org/cache/epub/1257/pg1257.cover.medium.jpg",
+    "file": "the-three-musketeers.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1257"
+  },
+  {
+    "id": 24,
+    "title": "The Scarlet Letter",
+    "author": "Nathaniel Hawthorne",
+    "genres": [
+      "Historical",
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4,
+    "year": 1850,
+    "synopsis": "A woman in Puritan New England is publicly punished for adultery and forced to wear a scarlet letter. The novel examines shame, guilt, and the hidden lives of a rigid community.",
+    "cover": "https://www.gutenberg.org/cache/epub/33/pg33.cover.medium.jpg",
+    "file": "the-scarlet-letter.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/33"
+  },
+  {
+    "id": 25,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "genres": [
+      "Mystery",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.6,
+    "year": 1892,
+    "synopsis": "A collection of short stories featuring the brilliant detective Sherlock Holmes and his loyal friend Dr. Watson. Each case presents a puzzle solved through observation and deduction.",
+    "cover": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg",
+    "file": "the-adventures-of-sherlock-holmes.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/1661"
+  },
+  {
+    "id": 26,
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "genres": [
+      "Mystery",
+      "Horror",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.5,
+    "year": 1902,
+    "synopsis": "A family curse and a fearsome hound draw Holmes and Watson to the bleak English moors. They must separate superstition from a carefully hidden human scheme.",
+    "cover": "https://www.gutenberg.org/cache/epub/2852/pg2852.cover.medium.jpg",
+    "file": "the-hound-of-the-baskervilles.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/2852"
+  },
+  {
+    "id": 27,
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "genres": [
+      "Mystery",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.2,
+    "year": 1887,
+    "synopsis": "The first Sherlock Holmes novel introduces the detective and his new roommate, Dr. Watson. A baffling murder leads them into a case with roots far beyond London.",
+    "cover": "https://www.gutenberg.org/cache/epub/244/pg244.cover.medium.jpg",
+    "file": "a-study-in-scarlet.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/244"
+  },
+  {
+    "id": 28,
+    "title": "Twenty Thousand Leagues Under the Seas",
+    "author": "Jules Verne",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1870,
+    "synopsis": "A marine biologist and his companions are taken aboard a mysterious submarine commanded by the enigmatic Captain Nemo. Their voyage explores the wonders and dangers of the deep ocean.",
+    "cover": "https://www.gutenberg.org/cache/epub/164/pg164.cover.medium.jpg",
+    "file": "twenty-thousand-leagues-under-the-seas.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/164"
+  },
+  {
+    "id": 29,
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.3,
+    "year": 1873,
+    "synopsis": "A precise English gentleman wagers that he can circle the globe in eighty days. His journey is complicated by delays, mishaps, and a persistent pursuer.",
+    "cover": "https://www.gutenberg.org/cache/epub/103/pg103.cover.medium.jpg",
+    "file": "around-the-world-in-eighty-days.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/103"
+  },
+  {
+    "id": 30,
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "status": "Completed",
+    "rating": 4.4,
+    "year": 1915,
+    "synopsis": "A traveling salesman wakes one morning to find himself transformed into a monstrous insect. The story explores alienation, family duty, and the fragility of ordinary life.",
+    "cover": "https://www.gutenberg.org/cache/epub/5200/pg5200.cover.medium.jpg",
+    "file": "the-metamorphosis.pdf",
+    "source_url": "https://www.gutenberg.org/ebooks/5200"
+  }
+]

@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# local database (users, libraries, catalog copy) - contains password hashes
+backend/data/
+
+# secrets and local config
+.env
+.env.*
+
+# logs, OS and editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PDFs of the books (large; uncomment to keep them out of GitHub)
+# backend/books/*.pdf

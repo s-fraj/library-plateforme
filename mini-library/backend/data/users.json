@@ -1,9 +1,0 @@
-[
-  {
-    "id": 1,
-    "name": "Admin",
-    "email": "admin@minilibrary.com",
-    "passwordHash": "$2a$10$Lp8E4vG0qOizZAow.jfMOuFSagTYJiVPB1fBbFtN3OpW8AnVyx8Va",
-    "role": "admin"
-  }
-]

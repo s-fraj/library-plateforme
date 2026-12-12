@@ -6,7 +6,7 @@ and add it to your personal library (**To Read / Reading Now / Finished**).
 
 - **Frontend:** Vue 3 (Composition API, `<script setup>`) + Vue Router + Vite
 - **Backend:** Express + JWT authentication + a JSON-file database (no database install needed)
-- Which TP is used where: see **[TP_USAGE.md](TP_USAGE.md)**
+
 
 ## Requirements
 
